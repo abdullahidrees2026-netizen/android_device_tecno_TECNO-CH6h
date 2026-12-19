@@ -13,10 +13,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/omni/config/common.mk)
 
 # Inherit from TECNO-CH6h device
-$(call inherit-product, device/tecno/TECNO-CH6h/device.mk)
+$(call inherit-product, device/tecno/TECNO_CH6h/device.mk)
 
-PRODUCT_DEVICE := TECNO-CH6h
-PRODUCT_NAME := omni_TECNO-CH6h
+PRODUCT_DEVICE := TECNO_CH6h
+PRODUCT_NAME := twrp_TECNO_CH6h
 PRODUCT_BRAND := TECNO
 PRODUCT_MODEL := TECNO CH6h
 PRODUCT_MANUFACTURER := tecno
