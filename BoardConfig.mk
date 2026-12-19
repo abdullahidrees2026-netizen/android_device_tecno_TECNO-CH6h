@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/tecno/TECNO-CH6h
+DEVICE_PATH := device/tecno/TECNO_CH6h
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
