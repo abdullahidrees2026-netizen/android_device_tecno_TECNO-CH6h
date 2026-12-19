@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_TECNO-CH6h.mk
+    $(LOCAL_DIR)/twrp_TECNO_CH6h.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_TECNO-CH6h-user \
-    omni_TECNO-CH6h-userdebug \
-    omni_TECNO-CH6h-eng
+    twrp_TECNO_CH6h-user \
+    twrp_TECNO_CH6h-userdebug \
+    twrp_TECNO_CH6h-eng
